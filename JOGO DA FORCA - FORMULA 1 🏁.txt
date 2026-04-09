@@ -1,0 +1,62 @@
+JOGO DA FORCA - FÓRMULA 1 🏁
+
+DESCRIÇÃO
+Este é um jogo da forca desenvolvido em Bash com tema de fórmula 1. 
+O jogador deve adivinhar palavras relacionadas ao universo F1, antes que as tentativas acabem. 
+
+REQUISITOS
+Sistema Operacional Linux
+Compatível com Bash 4+ em ambiente Ubuntu/Debian
+
+COMO EXECUTAR
+1.Salve o código em um arquivo, por exemplo:
+
+forca.sh
+
+2.Dê permissão de execução ao arquivo:
+
+chmod +x forca.sh
+
+3.Execute o jogo: 
+./forca.sh
+
+COMO JOGAR
+O jogo escolherá uma palavra aleatória relacionada à Fórmula 1.
+Você deve digitar uma letra. 
+Letras corretas serão reveladas na palavra.
+Letras erradas diminuem suas tentativas.
+Você tem 6 tentativas antes de perder. 
+
+
+REGRAS IMPORTANTES
+Digite apenas UMA letra por vez. 
+Letras repetidas não são permitidas (se a letra for digitada mais de uma vez, não será descontado tentativas).
+O jogo ignora letras minúsculas (transforma as entradas automaticamente em maiúsculas).
+
+
+CONDIÇÕES DE VITÓRIA
+Você vence ao descobrir todas as letras da palavra antes das tentativas acabarem. 
+
+CONDIÇÕES DE DERROTA
+Você perde se as tentativas chegarem a zero e a forca estiver completa.
+
+REJOGABILIDADE
+Ao final de cada partida, o jogo perguntará:
+Deseja jogar novamente? (s/n)
+Digite 's' para continuar ou qualquer outra tecla para sair.
+
+PLACAR
+O jogo mantém um placar durante a execução:
+Vitorias
+Derrotas
+São variáveis acumulativas, então ao término de casa partida, elas são atualizadas.
+
+MELHORIAS IMPLEMENTADAS
+Banco de palavras com tema diferente de Linux.
+Placar de vitórias e derrotas acumulativo.
+
+AUTORA
+Daiane Cristina Rocha
+3° Semestre de ADS / FATEC- Campinas
+
+Divirta-se jogando! 🏎️
